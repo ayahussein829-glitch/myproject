@@ -1,0 +1,66 @@
+:root{
+--main-color:#17a2b8 ;
+}
+.main-color{
+    color: #17a2b8;
+}
+@font-face {
+    font-family:font-regular;
+    src: url(../fonts/Crimson_Text/CrimsonText-Regular.ttf);
+}
+
+body{
+    background-color: #24353F;
+}
+.container{
+    background-color:#24353F ;
+    box-shadow:4px 4px 20px rgba(0, 0, 0, .3);
+    width: 55rem ;
+    
+}
+
+.form-control::placeholder{
+    color: gray;
+    opacity: 1;
+}
+ .form-control {
+    border-radius: 3px;
+    background-color: transparent;
+    color: white;
+}
+.form-control:focus {
+   
+    background-color:transparent;
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: none;  
+}
+.btn-primary{
+    background-color: transparent;
+    border-color: var(--main-color);
+    color: var(--main-color);
+    border-radius: 3px;
+    transition: all .5s  ;
+    
+}
+.btn-primary:focus{
+    box-shadow: 0 0 0 .2rem rgba(23, 162, 184, .5)
+}
+.btn-primary:hover{
+    background-color: var(--main-color);
+    color: white;
+    border-color: var(--main-color);
+}
+.container p.text-white{
+    font-family:font-regular;
+    font-size: 20px;
+}
+.container a{
+    font-family:font-regular;
+    font-size: 20px;
+    text-decoration: none;
+    transition: text-decoration .5s ;
+}
+a:hover{
+    text-decoration: underline;
+}
